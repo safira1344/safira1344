@@ -2,7 +2,7 @@
 
 ### OLÁ! Eu sou a Fernanda Mirely
 
-- 🌱 Estou estudando back-end e front-end
+- 💻 Programadora de Dados
 - 🫧 Graduada e mestranda em Sistemas de Informação
 - 🦋 Pronouns: ela/dela
 
@@ -15,6 +15,21 @@
 
 <div style="display: inline_block"><br>  
   <!--<img align="right" alt="Eri-GIF" height="128" width="128" src="https://cdn.discordapp.com/attachments/727827658964205599/873772799464988732/final.gif">-->
+
+## DATABASES
+[![MYSQL](https://img.shields.io/badge/MySQL-3590CC?style=for-the-badge&logo=mysql&logoColor=white)](https://github.com/safira1344)
+[![SQLSERVER](https://img.shields.io/badge/SQL_Server-262D38?style=for-the-badge&logo=MicrosoftSQLServer&logoColor=white)](https://github.com/safira1344)
+[![MONGODB](https://img.shields.io/badge/MongoDB-001E2B?style=for-the-badge&logo=mongodb&logoColor=00ED64)](https://github.com/safira1344)
+[![ORACLE](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://github.com/safira1344)
+[![POSTGRESQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/safira1344)
+[![GREENPLUM](https://img.shields.io/badge/Greenplum-00816D?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/safira1344)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)](https://github.com/safira1344)
+
+## BUSINESS INTELLIGENCE & DATA
+[![PENTAHO](https://img.shields.io/badge/Pentaho-005B9A?style=for-the-badge&logo=hitachi&logoColor=white)](https://github.com/safira1344)
+[![POWERBI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/safira1344)
+[![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://github.com/safira1344)
+[![SSAS](https://img.shields.io/badge/SSAS-512BD4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://github.com/safira1344)
   
 ## LANGUAGES & FRAMEWORKS
 [![C](https://img.shields.io/badge/C-346AD6?style=for-the-badge&logo=c&logoColor=white)](https://github.com/safira1344)
@@ -31,11 +46,6 @@
 [![BLAZOR](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)](https://github.com/safira1344)
 [![BOOTSTRAP](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://github.com/safira1344)
 
-## DATABASES
-[![MYSQL](https://img.shields.io/badge/MySQL-3590CC?style=for-the-badge&logo=mysql&logoColor=white)](https://github.com/safira1344)
-[![SQLSERVER](https://img.shields.io/badge/sqlserver-262D38?style=for-the-badge&logo=MicrosoftSQLServer&logoColor=white)](https://github.com/safira1344)
-[![MONGODB](https://img.shields.io/badge/MongoDB-001E2B?style=for-the-badge&logo=mongodb&logoColor=00ED64)](https://github.com/safira1344)
-
 ## TOOLS
 [![GIT](https://img.shields.io/badge/git-white?style=for-the-badge&logo=git&logoColor=E02F26)](https://github.com/safira1344)
 [![VSCODE](https://img.shields.io/badge/vscode-3BA0E3?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://github.com/safira1344)
@@ -44,6 +54,7 @@
 [![EXPRESSJS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)](https://github.com/safira1344)
 [![MARKDOWN](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/safira1344)
 [![FONTAWESOME](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white)](https://github.com/safira1344)
+[![JENKINS](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](https://github.com/safira1344)
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/safira1344)
    
 <!-- <div style="display: inline_block"><br>
